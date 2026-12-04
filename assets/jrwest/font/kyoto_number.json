@@ -1,0 +1,1 @@
+{"providers": [{"type": "space", "advances": {" ": 12, "　": 24}}, {"type": "bitmap", "file": "jrwest:font/kyoto_num_000.png", "ascent": 22, "height": 24, "chars": ["0123456789:"]}]}
