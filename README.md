@@ -1,11 +1,11 @@
-# JR West Style LED PIDS — v1.0.0-rc1
+# JR West Style LED PIDS
 
 非官方的 JR 西日本京都站风格列车信息显示屏，适用于 JCM。与 JR 西日本、Mojang 及相关模组作者无隶属或授权关系。
 
 ## 安装
 1. 安装 Minecraft 1.20.1、Fabric、MTR 4.0.4 和 JCM 2.2.0 对应版本。
 2. 将本 ZIP 放进 resourcepacks，启用本包并禁用旧 JRWest 版本。
-3. 启用 MTR 的 Use Custom MTR Font（如该设置可用）。选择四行 PIDS 的 JR West Style LED PIDS v1.0.0-rc1 预设。
+3. 启用 MTR 的 Use Custom MTR Font（如该设置可用）。选择四行 PIDS 的 JR West Style LED PIDS v1.0.1 预设。
 4. 资源发生变化后重载；仅调试脚本时使用 JCM 脚本快速重载（需开启调试模式）。
 
 ## 功能与配置
