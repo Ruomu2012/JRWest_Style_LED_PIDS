@@ -48,7 +48,7 @@ var SERVICE_END_TIME = "00:00";
 var SERVICE_START_TIME = "23:59";
 
 // 日英双语提示
-var SERVICE_END_JP = "⭐本日の運転は終了しました⭐";
+var SERVICE_END_JP = "本日の運転は終了しました";
 var SERVICE_END_EN = "Service has ended for today";
 
 // 显示参数
