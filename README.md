@@ -1,4 +1,4 @@
-# JR West Style LED PIDS — v1.0.0-rc1
+# JR West Style LED PIDS
 
 非官方的 JR 西日本京都站风格列车信息显示屏，适用于 JCM。与 JR 西日本、Mojang 及相关模组作者无隶属或授权关系。
 
